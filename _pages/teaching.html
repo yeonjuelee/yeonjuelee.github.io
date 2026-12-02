@@ -6,23 +6,63 @@ author_profile: true
 ---
 
 <style>
-  .course {
-    margin-bottom: 18px;
+  .archive h2 {
+    font-size: 1.3em;
+    font-weight: 600;
+    margin-top: 36px;
+    margin-bottom: 6px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e5e5e5;
   }
+
+  .archive h2:first-of-type {
+    margin-top: 0;
+  }
+
+  .archive h2 + p {
+    font-size: 0.85em;
+    color: #777;
+    margin-bottom: 22px;
+  }
+
+  .archive h2 + p em {
+    font-style: normal;
+  }
+
+  .course {
+    margin-bottom: 22px;
+  }
+
   .course-row {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    gap: 15px;
+    gap: 20px;
   }
+
+  .course-row strong {
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
   .semester {
     white-space: nowrap;
-    font-size: 0.9em;
+    font-size: 0.85em;
+    color: #777;
   }
+
   .instructor {
     font-size: 0.85em;
     color: #777;
-    font-style: italic;
+    font-style: normal;
+    margin-top: 4px;
+  }
+
+  @media (max-width: 600px) {
+    .course-row {
+      flex-direction: column;
+      gap: 3px;
+    }
   }
 </style>
 
