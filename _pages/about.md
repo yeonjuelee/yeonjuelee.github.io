@@ -12,3 +12,5 @@ I am a Ph.D. student in Political Science at The Ohio State University, speciali
 My research interests lie in comparative and international political economy, with a particular focus on how labor market structures shape political behavior.
 
 Methodologically, I draw on causal inference, survey and experimental methods, and computational text analysis.
+
+I hold a B.A. in political science from Duksung Women's University and an M.A. in international relations from Seoul National University.
