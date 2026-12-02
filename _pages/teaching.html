@@ -40,6 +40,12 @@ author_profile: true
     gap: 20px;
   }
 
+  .course-title {
+    flex: 1;
+    min-width: 0;
+    line-height: 1.5;
+  }
+
   .course-row strong {
     font-size: 1em;
     font-weight: 600;
@@ -53,11 +59,12 @@ author_profile: true
   }
 
   .instructor {
+    display: inline;
     font-size: 0.85em;
-    font-style: normal;
+    font-style: italic;
+    font-weight: 400;
     color: #777;
-    margin-top: 4px;
-    line-height: 1.6;
+    margin-left: 6px;
   }
 
   @media (max-width: 600px) {
@@ -73,10 +80,12 @@ author_profile: true
 
 <div class="course">
   <div class="course-row">
-    <strong>Political Analysis II</strong>
+    <div class="course-title">
+      <strong>Political Analysis II</strong>
+      <span class="instructor">Instructor: Prof. Scott Cook</span>
+    </div>
     <span class="semester">Autumn 2026</span>
   </div>
-  <div class="instructor">Instructor: Scott Cook</div>
 </div>
 
 <h2>Seoul National University</h2>
@@ -84,40 +93,50 @@ author_profile: true
 
 <div class="course">
   <div class="course-row">
-    <strong>International Organization and Dispute Resolution (English)</strong>
+    <div class="course-title">
+      <strong>International Organization and Dispute Resolution (English)</strong>
+      <span class="instructor">Instructor: Prof. Haillie Na-Kyung Lee</span>
+    </div>
     <span class="semester">Spring 2024</span>
   </div>
-  <div class="instructor">Instructor: Haillie Na-Kyung Lee</div>
 </div>
 
 <div class="course">
   <div class="course-row">
-    <strong>Modern International Political Economy of East Asia (English)</strong>
+    <div class="course-title">
+      <strong>Modern International Political Economy of East Asia (English)</strong>
+      <span class="instructor">Instructor: Prof. Haillie Na-Kyung Lee</span>
+    </div>
     <span class="semester">Fall 2023</span>
   </div>
-  <div class="instructor">Instructor: Haillie Na-Kyung Lee</div>
 </div>
 
 <div class="course">
   <div class="course-row">
-    <strong>International Political Economy</strong>
+    <div class="course-title">
+      <strong>International Political Economy</strong>
+      <span class="instructor">Instructor: Prof. Jong Hee Park</span>
+    </div>
     <span class="semester">Spring 2023</span>
   </div>
-  <div class="instructor">Instructor: Jong Hee Park</div>
 </div>
 
 <div class="course">
   <div class="course-row">
-    <strong>Freshman Seminar: Logical Analysis for Social Science</strong>
+    <div class="course-title">
+      <strong>Freshman Seminar: Logical Analysis for Social Science</strong>
+      <span class="instructor">Instructor: Prof. Dong-Jun Cho</span>
+    </div>
     <span class="semester">Winter 2022</span>
   </div>
-  <div class="instructor">Instructor: Dong-Jun Cho</div>
 </div>
 
 <div class="course">
   <div class="course-row">
-    <strong>International Political Economy of Development and Cooperation</strong>
+    <div class="course-title">
+      <strong>International Political Economy of Development and Cooperation</strong>
+      <span class="instructor">Instructor: Prof. Jong Hee Park</span>
+    </div>
     <span class="semester">Fall 2022</span>
   </div>
-  <div class="instructor">Instructor: Jong Hee Park</div>
 </div>
