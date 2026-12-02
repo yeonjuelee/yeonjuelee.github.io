@@ -7,8 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-Welcome to my website!
-
 I am a Ph.D. student in Political Science at The Ohio State University, specializing in Comparative Politics and Political Methodology.
 
 My research interests lie in comparative and international political economy, with a particular focus on how labor market structures shape political behavior.
