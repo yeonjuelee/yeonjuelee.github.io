@@ -40,6 +40,14 @@
 
 /* Align navigation with main content */
 @include breakpoint($large) {
+  .masthead__inner-wrap {
+    max-width: none;
+    width: 100%;
+    padding-left: 2%;
+    padding-right: 2%;
+    box-sizing: border-box;
+  }
+
   .greedy-nav {
     container-type: inline-size;
 
@@ -53,7 +61,7 @@
       }
 
       > li:first-child {
-        width: calc(21.1864cqw - 1rem);
+        width: calc(21.18644cqw - 1rem);
         padding-right: 0;
       }
     }
