@@ -13,4 +13,4 @@ My research interests lie in comparative and international political economy, wi
 
 Methodologically, I draw on causal inference, survey and experimental methods, and computational text analysis.
 
-I hold a B.A. in political science from Duksung Women's University and an M.A. in international relations from Seoul National University.
+I hold a B.A. in political science and international trade (*summa cum laude*) from Duksung Women's University and an M.A. in international relations from Seoul National University.
