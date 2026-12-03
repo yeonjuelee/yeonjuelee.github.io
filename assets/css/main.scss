@@ -36,3 +36,26 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+
+/* Align navigation with main content */
+@include breakpoint($large) {
+  .greedy-nav {
+    container-type: inline-size;
+
+    .visible-links {
+      display: flex;
+      width: max-content;
+      align-items: center;
+
+      > li {
+        flex: 0 0 auto;
+      }
+
+      > li:first-child {
+        width: calc(21.1864cqw - 1rem);
+        padding-right: 0;
+      }
+    }
+  }
+}
