@@ -35,3 +35,17 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* Align navigation with main content */
+@media (min-width: 925px) {
+  #site-nav .visible-links > .masthead__menu-item--lg {
+    min-width: 170px;
+    padding-right: 0;
+  }
+}
+
+@media (min-width: 1280px) {
+  #site-nav .visible-links > .masthead__menu-item--lg {
+    min-width: 246px;
+  }
+}
