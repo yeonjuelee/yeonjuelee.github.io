@@ -13,9 +13,9 @@
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item {% if page.url contains link.url and link.url != '/' %}selected{% endif %}">
-              <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
-            </li>
+            <li class="masthead__menu-item masthead__menu-item--lg persist">
+  <a style="pointer-events: none; cursor: default;">{{ site.title }}</a>
+</li>
           {% endfor %}
           <li id="theme-toggle" class="masthead__menu-item persist tail">
             <button type="button" aria-label="Toggle color theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></button>
