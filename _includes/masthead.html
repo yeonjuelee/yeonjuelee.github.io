@@ -1,11 +1,25 @@
 {% include base_path %}
+
+<style>
+  .greedy-nav .visible-links .site-title-static {
+    cursor: default;
+    pointer-events: none;
+    text-decoration: none !important;
+  }
+
+  .greedy-nav .visible-links .site-title-static::before,
+  .greedy-nav .visible-links .site-title-static::after {
+    display: none !important;
+  }
+</style>
+
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist">
-            <a style="cursor: default;">{{ site.title }}</a>
+            <a class="site-title-static">{{ site.title }}</a>
           </li>
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
