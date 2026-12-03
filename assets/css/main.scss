@@ -2,6 +2,13 @@
 ---
 ---
 
+/*
+ * This file controls what is imported from /_sass
+ *
+ * Note that the files are processed in the order they are imported, so they are partly
+   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ */
+
 @import
     "vendor/breakpoint/breakpoint",
 
@@ -30,48 +37,3 @@
     "layout/archive",
     "layout/sidebar"
 ;
-
-
-/* Align navigation with main content */
-@include breakpoint($large) {
-
-    #site-nav {
-        position: relative;
-        width: 100%;
-    }
-
-    #site-nav .visible-links {
-        display: flex;
-        align-items: center;
-        width: max-content;
-        margin-left: 21.18644%;
-    }
-
-    #site-nav .visible-links > li:first-child {
-        position: absolute;
-        left: 0;
-        top: 50%;
-        transform: translateY(-50%);
-        padding-right: 0;
-        width: auto;
-    }
-
-    #site-nav .visible-links > li:nth-child(2) > a {
-        margin-left: 0;
-    }
-
-    /* Consistent content width */
-    #main .archive {
-        @include suffix(2 of 12);
-    }
-}
-
-
-/* Consistent top spacing */
-.page__title:empty {
-    display: none;
-}
-
-#main .archive > h2:first-of-type {
-    margin-top: 0;
-}
