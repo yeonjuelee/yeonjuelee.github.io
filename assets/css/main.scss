@@ -1,3 +1,4 @@
+
 ---
 ---
 
@@ -5,7 +6,7 @@
  * This file controls what is imported from /_sass
  *
  * Note that the files are processed in the order they are imported, so they are partly
-   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ * sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
  */
 
 @import
@@ -40,14 +41,6 @@
 
 /* Align navigation with main content */
 @include breakpoint($large) {
-  .masthead__inner-wrap {
-    max-width: none;
-    width: 100%;
-    padding-left: 2%;
-    padding-right: 2%;
-    box-sizing: border-box;
-  }
-
   .greedy-nav {
     container-type: inline-size;
 
@@ -66,4 +59,22 @@
       }
     }
   }
+}
+
+
+/* Consistent content width */
+@include breakpoint($large) {
+  .archive {
+    @include suffix(2 of 12);
+  }
+}
+
+
+/* Consistent top spacing */
+.page__title:empty {
+  display: none;
+}
+
+#main .archive > h2:first-of-type {
+  margin-top: 0;
 }
