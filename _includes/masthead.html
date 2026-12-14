@@ -41,27 +41,3 @@
     </div>
   </div>
 </div>
-
-<script>
-  // Align the first menu link ("Home") with the left edge of the main content
-  (function () {
-    function alignNav() {
-      var title = document.querySelector('.greedy-nav .visible-links li:first-child');
-      var firstLink = document.querySelector('.greedy-nav .visible-links li:nth-child(2) a');
-      var content = document.querySelector('.page__content') || document.querySelector('.archive');
-      if (!title || !firstLink || !content) return;
-
-      title.style.width = '';                 // reset to the default first
-      if (window.innerWidth < 925) return;    // keep the default layout on small screens
-
-      var contentLeft = content.getBoundingClientRect().left
-                      + parseFloat(getComputedStyle(content).paddingLeft);
-      var diff = contentLeft - firstLink.getBoundingClientRect().left;
-      if (diff > 0) {
-        title.style.width = (title.getBoundingClientRect().width + diff) + 'px';
-      }
-    }
-    window.addEventListener('load', alignNav);
-    window.addEventListener('resize', alignNav);
-  })();
-</script>
